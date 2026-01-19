@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Luna | 治愈系猫咪梦境</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+    
+    <script>
+      // 仅在 process 不存在时提供空壳，绝不覆盖已有的 process.env.API_KEY
+      if (typeof window.process === 'undefined') {
+        window.process = { env: {} };
+      }
+      
+      // 错误诊断脚本保持开启
+      window.onerror = function(msg, url, line, col, error) {
+        var errorDiv = document.getElementById('debug-error');
+        if (!errorDiv) {
+          errorDiv = document.createElement('div');
+          errorDiv.id = 'debug-error';
+          errorDiv.style = "position:fixed;top:0;left:0;width:100%;background:#ff4757;color:white;padding:20px;z-index:10000;font-family:monospace;font-size:12px;white-space:pre-wrap;box-shadow:0 4px 12px rgba(0,0,0,0.2);";
+          document.body.appendChild(errorDiv);
+        }
+        errorDiv.textContent = "【运行错误】\n" + msg + "\n文件: " + url + "\n行列: " + line + ":" + col;
+      };
+    </script>
+
+    <style>
+      :root {
+        --c-main: #FFB7C5;
+        --c-paper: #FDFBFA;
+        --c-ink: #5D534A;
+      }
+      body {
+        font-family: 'system-ui', -apple-system, sans-serif;
+        background: var(--c-paper);
+        color: var(--c-ink);
+        margin: 0;
+        background-image: radial-gradient(#F5E6E0 1px, transparent 1px);
+        background-size: 20px 20px;
+        overflow-x: hidden;
+      }
+      .font-hand { font-family: 'ZCOOL KuaiLe', cursive; }
+      .sketch-border {
+        border: 3px solid var(--c-ink);
+        border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+        background: white;
+      }
+      .paper-texture::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+        opacity: 0.4;
+        pointer-events: none;
+        z-index: 999;
+      }
+    </style>
+
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@19.0.0/jsx-runtime",
+    "@google/genai": "https://esm.sh/@google/genai@1.37.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="paper-texture">
+    <div id="root">
+      <div style="display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;gap:15px;background:#FDFBFA;">
+        <div style="font-size:40px;animation:bounce 2s infinite">🌙</div>
+        <div style="font-family:'ZCOOL KuaiLe', cursive;color:#FFB7C5;font-size:18px;">正在构筑梦境世界...</div>
+      </div>
+    </div>
+    <script type="module" src="index.tsx"></script>
+    <style>@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }</style>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

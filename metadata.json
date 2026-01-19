@@ -1,0 +1,7 @@
+{
+  "name": "LunaSleep - AI 梦境伴侣",
+  "description": "智能睡眠助手，具有动态升级的睡前提醒、梦话转录和 AI 梦境重建功能。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

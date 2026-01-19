@@ -1,0 +1,19 @@
+
+{
+  "name": "LunaSleep 梦境伴侣",
+  "short_name": "Luna",
+  "description": "智能睡眠助手与 AI 猫咪伴侣",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fefaf6",
+  "theme_color": "#ffb7c5",
+  "scope": ".",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3094/3094371.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
